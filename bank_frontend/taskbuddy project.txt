@@ -1,0 +1,10 @@
+def nameAge(name, age):
+    print("hi,I am",name )
+    print("my age is",age)
+    
+    
+print("case 1:")
+nameAge("ajay", 20)    
+
+print("case 2:")
+nameAge(20,"ajay")

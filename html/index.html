@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="eng">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bank Management System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<h1>Bank Management System</h1>
+<p>A working web version of the Python OOP project: create accounts, deposit, withdraw and check balances. Data stays in this browser.</p>
+<div class="pillars"><span>Encapsulation</span><span>Abstraction</span><span>Inheritance</span><span>Polymorphism</span></div>
+</div></header>
+
+<main class="wrap">
+<div class="grid">
+<section class="card" aria-labelledby="opsH">
+<h2 id="opsH">Choose an operation</h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div id="form"></div>
+<div id="out" role="status" aria-live="polite">Pick an operation to begin.</div>
+</section>
+
+<div>
+<section class="card" aria-labelledby="accH" style="margin-bottom:20px">
+<h2 id="accH">Accounts</h2>
+<div id="accts"></div>
+</section>
+<section class="card" aria-labelledby="logH">
+<h2 id="logH">What the classes did</h2>
+<ul class="log" id="log"><li class="empty">Actions will appear here, showing which class handled each rule.</li></ul>
+</section>
+</div>
+</div>
+</main>
+<footer><span>Rules: Savings keeps a minimum of ₹500 and earns 4% interest. Current allows an overdraft up to ₹10,000.</span><button id="reset">Reset all data</button></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
